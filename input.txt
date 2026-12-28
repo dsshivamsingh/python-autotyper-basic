@@ -1,0 +1,1 @@
+The failure meets all three criteria for valid model failures:
